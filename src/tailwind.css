@@ -18127,11 +18127,11 @@ video {
 }
 
 .text-xs {
-  font-size: 0.75rem;
+  font-size: .75rem;
 }
 
 .text-sm {
-  font-size: 0.875rem;
+  font-size: .875rem;
 }
 
 .text-base {
@@ -18164,6 +18164,10 @@ video {
 
 .text-6xl {
   font-size: 4rem;
+}
+
+.text-2xs {
+  font-size: .65rem;
 }
 
 .leading-3 {
@@ -60792,11 +60796,11 @@ video {
   }
 
   .sm\:text-xs {
-    font-size: 0.75rem;
+    font-size: .75rem;
   }
 
   .sm\:text-sm {
-    font-size: 0.875rem;
+    font-size: .875rem;
   }
 
   .sm\:text-base {
@@ -60829,6 +60833,10 @@ video {
 
   .sm\:text-6xl {
     font-size: 4rem;
+  }
+
+  .sm\:text-2xs {
+    font-size: .65rem;
   }
 
   .sm\:leading-3 {
@@ -103392,11 +103400,11 @@ video {
   }
 
   .md\:text-xs {
-    font-size: 0.75rem;
+    font-size: .75rem;
   }
 
   .md\:text-sm {
-    font-size: 0.875rem;
+    font-size: .875rem;
   }
 
   .md\:text-base {
@@ -103429,6 +103437,10 @@ video {
 
   .md\:text-6xl {
     font-size: 4rem;
+  }
+
+  .md\:text-2xs {
+    font-size: .65rem;
   }
 
   .md\:leading-3 {
@@ -145992,11 +146004,11 @@ video {
   }
 
   .lg\:text-xs {
-    font-size: 0.75rem;
+    font-size: .75rem;
   }
 
   .lg\:text-sm {
-    font-size: 0.875rem;
+    font-size: .875rem;
   }
 
   .lg\:text-base {
@@ -146029,6 +146041,10 @@ video {
 
   .lg\:text-6xl {
     font-size: 4rem;
+  }
+
+  .lg\:text-2xs {
+    font-size: .65rem;
   }
 
   .lg\:leading-3 {
@@ -188592,11 +188608,11 @@ video {
   }
 
   .xl\:text-xs {
-    font-size: 0.75rem;
+    font-size: .75rem;
   }
 
   .xl\:text-sm {
-    font-size: 0.875rem;
+    font-size: .875rem;
   }
 
   .xl\:text-base {
@@ -188629,6 +188645,10 @@ video {
 
   .xl\:text-6xl {
     font-size: 4rem;
+  }
+
+  .xl\:text-2xs {
+    font-size: .65rem;
   }
 
   .xl\:leading-3 {
@@ -231192,11 +231212,11 @@ video {
   }
 
   .light-mode\:text-xs {
-    font-size: 0.75rem;
+    font-size: .75rem;
   }
 
   .light-mode\:text-sm {
-    font-size: 0.875rem;
+    font-size: .875rem;
   }
 
   .light-mode\:text-base {
@@ -231229,6 +231249,10 @@ video {
 
   .light-mode\:text-6xl {
     font-size: 4rem;
+  }
+
+  .light-mode\:text-2xs {
+    font-size: .65rem;
   }
 
   .light-mode\:leading-3 {
