@@ -3,7 +3,7 @@ import { formatDaily } from "utils/formatter";
 
 export const useGetStatesDailyData = () => {
   const { data = [] } = useSWR(
-    "https://github.com/bigdropincs/uscovid19/blob/refs/heads/main/data/states.json"
+    "https://raw.githubusercontent.com/bigdropincs/uscovid19/refs/heads/main/data/states.json"
   );
 
   let formatted = {};
