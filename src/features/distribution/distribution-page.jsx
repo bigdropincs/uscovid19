@@ -1,18 +1,18 @@
 import React, { useState, useMemo, useEffect } from "react";
 import { set } from "d3-collection";
 import { sum } from "d3-array";
-import { useGetStatesDailyData } from "hooks/useGetStatesDailyData";
-import { Loader } from "components/Loader";
-import { PageContainer } from "components/PageContainer";
-import { StatCard } from "components/StatCard";
-import { Map } from "components/Map";
-import { Icon } from "components/Icon";
+import { useStatesDailyData } from "hooks/use-states-daily-data";
+import { Loader } from "components/loader";
+import { PageContainer } from "components/page-container";
+import { StatCard } from "components/stat-card";
+import { Map } from "components/map";
+import { Icon } from "components/icon";
 import { formatDate, formatNumber } from "utils/formatter";
 
 const US_POPULATION = 400376491;
 
 export const DistributionPage = () => {
-  const { raw, isLoading } = useGetStatesDailyData();
+  const { raw, isLoading } = useStatesDailyData();
   const [sliderIndex, setSliderIndex] = useState(0);
   const [sliderInterval, setSliderInterval] = useState(null);
   const [playing, setPlaying] = useState(false);

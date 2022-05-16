@@ -8,7 +8,7 @@ import { scaleSqrt, scaleThreshold } from "d3-scale";
 
 import StatesWithPopulation from "data/states.json";
 import { formatNumber, formatDate, parseDate } from "utils/formatter";
-import { ChoroLegend } from "./ChoroLegend";
+import { MapLegend } from "./map-legend";
 
 const colorSchemes = {
   gray: [
@@ -176,7 +176,7 @@ export const Map = ({
         )}
       >
         {useChoropleth ? (
-          <ChoroLegend
+          <MapLegend
             color={getColor[currentField]}
             height={36}
             width={300}

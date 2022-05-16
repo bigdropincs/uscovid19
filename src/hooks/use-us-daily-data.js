@@ -1,7 +1,7 @@
 import useSWR from "swr";
 import { formatDaily } from "utils/formatter";
 
-export const useGetUSDailyData = () => {
+export const useUsDailyData = () => {
   const { data = [] } = useSWR(
     "https://raw.githubusercontent.com/bigdropincs/uscovid19/refs/heads/main/data/us.json"
   );

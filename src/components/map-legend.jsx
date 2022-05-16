@@ -1,7 +1,7 @@
 import { format } from "d3-format";
 import { scaleLinear } from "d3-scale";
 
-export const ChoroLegend = ({
+export const MapLegend = ({
   color,
   tickSize = 6,
   width = 320,

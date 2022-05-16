@@ -1,11 +1,11 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { SWRConfig } from "swr";
-import { Navigation } from "components/Navigation";
-import { Footer } from "components/Footer";
-import { TrendPage } from "features/trend/TrendPage";
-import { DistributionPage } from "features/distribution/DistributionPage";
-import { ComparePage } from "features/compare/ComparePage";
-import { AboutPage } from "features/about/AboutPage";
+import { Navigation } from "components/navigation";
+import { Footer } from "components/footer";
+import { TrendPage } from "features/trend/trend-page";
+import { DistributionPage } from "features/distribution/distribution-page";
+import { ComparePage } from "features/compare/compare-page";
+import { AboutPage } from "features/about/about-page";
 
 const App = () => {
   return (

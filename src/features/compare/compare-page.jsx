@@ -1,4 +1,4 @@
-import { PageContainer } from "components/PageContainer";
+import { PageContainer } from "components/page-container";
 
 export const ComparePage = () => {
   return <PageContainer>Coming Soon</PageContainer>;

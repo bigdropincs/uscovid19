@@ -1,6 +1,6 @@
 import { stateAbbrevToFullname } from "utils/map-utils";
-import { Progress } from "components/Progress";
-import { Loader } from "components/Loader";
+import { Progress } from "components/progress";
+import { Loader } from "components/loader";
 import { formatNumber } from "utils/formatter";
 
 export const Sidebar = ({

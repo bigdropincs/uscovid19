@@ -1,19 +1,19 @@
 import React, { useState } from "react";
-import { useGetUSDailyData } from "hooks/useGetUSDailyData";
-import { useGetStatesDailyData } from "hooks/useGetStatesDailyData";
-import { PageContainer } from "components/PageContainer";
-import { Sidebar } from "features/trend/Sidebar";
-import { SELECTIONS } from "./DataFilter";
-import { Featured } from "./Featured";
-import "./TrendPage.css";
+import { useUsDailyData } from "hooks/use-us-daily-data";
+import { useStatesDailyData } from "hooks/use-states-daily-data";
+import { PageContainer } from "components/page-container";
+import { Sidebar } from "features/trend/sidebar";
+import { SELECTIONS } from "./data-filter";
+import { Featured } from "./featured";
+import "./trend-page.css";
 
 export const TrendPage = () => {
-  const { isLoading: isLoadingDaily, data: usDailyData } = useGetUSDailyData();
+  const { isLoading: isLoadingDaily, data: usDailyData } = useUsDailyData();
   const {
     isLoading: isLoadingStates,
     data: statesDailyData,
     states,
-  } = useGetStatesDailyData();
+  } = useStatesDailyData();
 
   const [selectedState, setSelectedState] = useState(
     localStorage.getItem("selectedState") || undefined

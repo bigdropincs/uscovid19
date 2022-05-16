@@ -11,7 +11,7 @@ import {
   appendTooltip,
 } from "utils/chart-utils";
 import { formatNumber } from "utils/formatter";
-import "./LineChart.css";
+import "./line-chart.css";
 
 const defaultOptions = {
   margin: {

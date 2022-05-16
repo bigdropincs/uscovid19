@@ -1,11 +1,11 @@
 import { differenceInDays } from "date-fns";
-import { Card } from "components/Card";
-import { StatCard, StatRow } from "components/StatCard";
-import { LineChart } from "components/LineChart";
+import { Card } from "components/card";
+import { StatCard, StatRow } from "components/stat-card";
+import { LineChart } from "components/line-chart";
 import { growthRate } from "utils/stats";
 import { stateAbbrevToFullname } from "utils/map-utils";
 import { formatNumber } from "utils/formatter";
-import { DataFilter, SELECTIONS } from "./DataFilter";
+import { DataFilter, SELECTIONS } from "./data-filter";
 
 const selectionToLabels = {
   [SELECTIONS.time]: {
